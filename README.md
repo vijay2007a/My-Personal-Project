@@ -9,3 +9,4 @@ This repository is my personal project for learning Git and GitHub.
 
 ## Features
 - Version control with Git and GitHub
+- Practice with cloning, committing and pushing
